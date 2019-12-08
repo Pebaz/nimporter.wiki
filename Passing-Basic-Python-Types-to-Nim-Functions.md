@@ -14,7 +14,15 @@ It is assumed that the `nimporter` library is imported before importing the Nim 
 
 ```python
 import nimporter  # Allow the import of Nim modules
-import test_int.nim
+import test_int
 
 print(add_nums(1024, 2048))  # Prints 3072
+```
+
+```nim
+# test_int.nim
+import nimpy
+
+proc add_nums(a: int, b: int): int {.exportpy.} =
+    return a + b
 ```
