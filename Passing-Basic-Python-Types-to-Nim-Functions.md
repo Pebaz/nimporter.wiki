@@ -1,5 +1,3 @@
-# Passing Basic Python Types to Nim Functions
-
 In this section, we will explore how to pass these data types to Nim functions:
 
 * `int`
