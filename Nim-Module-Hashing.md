@@ -52,6 +52,7 @@ import car  # car.nim
 ```
 
 To this:
+```
 import nimporter
 car = nimporter.Nimporter.import_nim_module('car')
 ```
