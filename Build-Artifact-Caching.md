@@ -6,7 +6,7 @@ If one is found, it is subsequently imported after [checking the Nim module's ha
 
 If one is not found, the module is built and the artifact is stored in the `__pycache__` directory along with the other compiled Python files (`.pyc`).
 
-Another option is to [force recompilation](https://github.com/Pebaz/nimporter/wiki/Always-Build-(Ignore-Cached-Build-Artifacts)) for all Nim modules you want to import.
+You can also set Nimporter to [force recompilation](https://github.com/Pebaz/nimporter/wiki/Always-Build-(Ignore-Cached-Build-Artifacts)) for all Nim modules you want to import.
 
 ### Benefits
 
